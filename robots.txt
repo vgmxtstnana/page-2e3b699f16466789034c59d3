@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xn--dlqr72e2kdlow.com/sitemap.xml
